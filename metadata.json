@@ -1,0 +1,5 @@
+{
+  "name": "Tata Usaha SMK App",
+  "description": "Aplikasi manajemen persuratan (Surat Masuk & Surat Keluar) untuk Tata Usaha SMK dengan fitur pencarian dan ekspor.",
+  "requestFramePermissions": []
+}
